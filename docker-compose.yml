@@ -1,0 +1,9 @@
+services:
+  backend:
+    build: ./backend
+    ports: ["8000:8000"]
+    env_file: ./backend/.env
+    environment:
+      DATA_PATH: /data/train.csv
+    volumes:
+      - ./backend/data:/data:ro

@@ -1,0 +1,14 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30
+pydantic>=2.7,<3
+python-dotenv>=1.0
+pandas>=2.2,<4
+numpy>=1.26,<3
+scikit-learn>=1.5,<2
+joblib>=1.4
+langchain-core>=1.0,<2
+langchain-community>=0.4,<1
+langchain-text-splitters>=1.0,<2
+langchain-google-genai>=4.0,<5
+faiss-cpu>=1.8
+pypdf>=5

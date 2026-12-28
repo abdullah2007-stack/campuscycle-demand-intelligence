@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f7fa; color: #1c2430; }
+header { background: #14325c; color: white; padding: 12px 20px; }
+header h1 { margin: 0 0 8px; font-size: 1.4rem; }
+nav { display: flex; flex-wrap: wrap; gap: 6px; }
+nav button { background: transparent; color: white; border-color: #6f87ad; }
+nav button.active { background: white; color: #14325c; }
+main { max-width: 1150px; margin: 0 auto; padding: 16px; }
+button { padding: 7px 12px; border: 1px solid #b9c3d1; border-radius: 6px; background: white; cursor: pointer; margin: 2px; }
+button:disabled { opacity: .5; }
+input, select { padding: 7px; border: 1px solid #b9c3d1; border-radius: 6px; }
+.filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-bottom: 14px; }
+.filters label { display: flex; flex-direction: column; font-size: .8rem; gap: 3px; }
+.card { background: white; border: 1px solid #e1e6ee; border-radius: 10px; padding: 16px; margin-bottom: 14px; min-width: 0; }
+.card h3 { margin-top: 0; text-transform: capitalize; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; }
+.kpis small { display: block; color: #66728a; }
+.kpis strong { font-size: 1.6rem; }
+.kpis strong.small { font-size: 1rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 14px; }
+img { max-width: 100%; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; margin-top: 8px; }
+th, td { border-bottom: 1px solid #e1e6ee; padding: 7px; text-align: left; white-space: nowrap; }
+th { cursor: pointer; }
+.heatmap { min-width: 620px; }
+.heat-row { display: grid; grid-template-columns: 40px repeat(24, 1fr); gap: 2px; margin-bottom: 2px; font-size: .8rem; }
+.heat-row i { height: 22px; border-radius: 3px; }
+.result { font-size: 1.5rem; font-weight: 700; }
+.muted { color: #66728a; }
+.error { color: #b3261e; }
+.message { border-top: 1px solid #e1e6ee; }
+.answer { white-space: pre-wrap; }
+.ask { display: flex; gap: 8px; }
+.ask input { flex: 1; min-width: 0; }

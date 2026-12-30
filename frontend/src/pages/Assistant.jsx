@@ -30,7 +30,7 @@ export default function Assistant() {
       {chat.map((item, i) => (
         <div key={i} className="message">
           <p><b>You:</b> {item.question}</p>
-          <p className="answer">{item.answer}</p>
+          <p className="answer">{item.answer.replaceAll('**', '')}</p>
           {item.sources.map((s, n) => (
             <details key={n}><summary>[{n + 1}] {s.source}</summary><p>{s.snippet}</p></details>
           ))}
